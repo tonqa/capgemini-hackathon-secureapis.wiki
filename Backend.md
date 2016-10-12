@@ -4,4 +4,5 @@ The WSO2 API Manager does not seem to be standardized. The default "Authorizatio
 
 TODO: We already get the token and parse it into a Map<String, Object> at JwtAuthenticationTokenFilter.java. These fields need to be connected to the user class.
 
+Here you can see how the configuration of the WSO2 API Manager needs to be done_:
 [Passing Enduser Attributes to the Backend Using JWT](https://docs.wso2.com/display/AM180/Passing+Enduser+Attributes+to+the+Backend+Using+JWT)
