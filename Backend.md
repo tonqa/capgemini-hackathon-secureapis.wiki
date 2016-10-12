@@ -4,6 +4,8 @@ The WSO2 API Manager does not seem to be standardized. The default "Authorizatio
 
 TODO: We already get the token and parse it into a Map<String, Object> at JwtAuthenticationTokenFilter.java. These fields need to be connected to the user class. ([example](https://dzone.com/articles/validating-jwt-with-spring-boot-and-springsecurity))
 
+[JWT Documentation](https://github.com/jwtk/jjwt)
+
 Before creating an API you have to enable the usage of JWT in <APIM_HOME>/repository/conf/api-manager.xml by uncommenting following line:  `<EnableTokenGeneration>true</EnableTokenGeneration>`
 
 More detailed information can be found here:
