@@ -7,3 +7,8 @@ The 'restaurantfrontend' branch contains a simple web application which uses the
 * **Products:** The Server uses the API with the token found in the cookie to the API Manager.
 
 Useful WSO2 Doc: https://docs.wso2.com/display/AM190/Generating+Access+Tokens+with+Authorization+Code+-+Authorization+Code+Grant+Type
+
+## Frameworks / Products used:
+* [WSO2 API Manager](http://wso2.com/products/api-manager/)
+* [Spring](https://spring.io/)
+* [Thymeleaf](http://www.thymeleaf.org/)
